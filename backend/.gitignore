@@ -1,0 +1,38 @@
+# =========================
+# Entornos Virtuales
+# (Pesan mucho y cada desarrollador debe crear el suyo)
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Variables de Entorno / Secretos
+# (NUNCA subir por seguridad: contraseñas, tokens, etc.)
+# =========================
+.env
+.env.local
+
+# =========================
+# Archivos compilados de Python y Caché
+# (Se generan automáticamente)
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# =========================
+# Bases de datos locales
+# (Si haces pruebas con SQLite, no subas los datos)
+# =========================
+*.sqlite3
+db.sqlite3
+
+# =========================
+# Configuraciones locales de editores
+# =========================
+.vscode/
+.idea/
+*.swp

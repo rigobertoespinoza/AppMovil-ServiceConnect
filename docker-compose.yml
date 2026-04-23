@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgres:latest
+    container_name: service_connect_db
+    env_file:
+      - .env
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data_18:/var/lib/postgresql  
+      - ./database/bdd.sql:/tmp/bdd.sql
+
+  api:
+    build: ./backend
+    container_name: service_connect_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    env_file:
+      - .env
+    depends_on:
+      - db
+
+volumes:
+  pg_data_18:
